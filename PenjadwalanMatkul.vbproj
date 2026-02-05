@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{80478119-EFDD-40AF-9546-1D5B08C340F7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>PenjadwalanMatkul.My.MyApplication</StartupObject>
+    <RootNamespace>PenjadwalanMatkul</RootNamespace>
+    <AssemblyName>PenjadwalanMatkul</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>PenjadwalanMatkul.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>PenjadwalanMatkul.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Data, Version=6.9.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\MySQL\MySQL Connector Net 6.9.5\Assemblies\v4.5\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CryLapDataDosen.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryLapDataDosen.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CryLapDataDosenPengampu.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryLapDataDosenPengampu.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CryLapDataMatkul.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryLapDataMatkul.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CryLapdataPenjadwalanMataKuliah1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryLapdataPenjadwalanMataKuliah.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FormBioDosen.Designer.vb">
+      <DependentUpon>FormBioDosen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormBioDosen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBioMatkul.Designer.vb">
+      <DependentUpon>FormBioMatkul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormBioMatkul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBioPengampuMatakuliah.Designer.vb">
+      <DependentUpon>FormBioPengampuMatakuliah.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormBioPengampuMatakuliah.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBioPenjadwalanMatkul.Designer.vb">
+      <DependentUpon>FormBioPenjadwalanMatkul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormBioPenjadwalanMatkul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDosenPengampu.Designer.vb">
+      <DependentUpon>FormDosenPengampu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormDosenPengampu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInformasi.Designer.vb">
+      <DependentUpon>FormInformasi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormInformasi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPenjadwalanMatkul.Designer.vb">
+      <DependentUpon>FormPenjadwalanMatkul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormPenjadwalanMatkul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDosen.Designer.vb">
+      <DependentUpon>FrmDosen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDosen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHari.Designer.vb">
+      <DependentUpon>FrmHari.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHari.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLapDataDosen.designer.vb">
+      <DependentUpon>FrmLapDataDosen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLapDataDosen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLapDataMataKuliah.Designer.vb">
+      <DependentUpon>FrmLapDataMataKuliah.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLapDataMataKuliah.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLapdataPenjadwalanMatkul.designer.vb">
+      <DependentUpon>FrmLapdataPenjadwalanMatkul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLapdataPenjadwalanMatkul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLapDosenPengampuMataKuliah.designer.vb">
+      <DependentUpon>FrmLapDosenPengampuMataKuliah.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLapDosenPengampuMataKuliah.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.vb">
+      <DependentUpon>FrmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMatkul.Designer.vb">
+      <DependentUpon>FrmMatkul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMatkul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMenuUtama.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMenuUtama.Designer.vb">
+      <DependentUpon>FrmMenuUtama.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmProdi.Designer.vb">
+      <DependentUpon>FrmProdi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmProdi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRuangan.Designer.vb">
+      <DependentUpon>FrmRuangan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRuangan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleDB.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CryLapDataDosen.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryLapDataDosen.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CryLapDataDosenPengampu.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryLapDataDosenPengampu.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CryLapDataMatkul.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryLapDataMatkul.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CryLapdataPenjadwalanMataKuliah.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryLapdataPenjadwalanMataKuliah1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBioDosen.resx">
+      <DependentUpon>FormBioDosen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBioMatkul.resx">
+      <DependentUpon>FormBioMatkul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBioPengampuMatakuliah.resx">
+      <DependentUpon>FormBioPengampuMatakuliah.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBioPenjadwalanMatkul.resx">
+      <DependentUpon>FormBioPenjadwalanMatkul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDosenPengampu.resx">
+      <DependentUpon>FormDosenPengampu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInformasi.resx">
+      <DependentUpon>FormInformasi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPenjadwalanMatkul.resx">
+      <DependentUpon>FormPenjadwalanMatkul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDosen.resx">
+      <DependentUpon>FrmDosen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHari.resx">
+      <DependentUpon>FrmHari.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLapDataDosen.resx">
+      <DependentUpon>FrmLapDataDosen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLapDataMataKuliah.resx">
+      <DependentUpon>FrmLapDataMataKuliah.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLapdataPenjadwalanMatkul.resx">
+      <DependentUpon>FrmLapdataPenjadwalanMatkul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLapDosenPengampuMataKuliah.resx">
+      <DependentUpon>FrmLapDosenPengampuMataKuliah.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMatkul.resx">
+      <DependentUpon>FrmMatkul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenuUtama.resx">
+      <DependentUpon>FrmMenuUtama.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmProdi.resx">
+      <DependentUpon>FrmProdi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmRuangan.resx">
+      <DependentUpon>FrmRuangan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
